@@ -1,0 +1,512 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Azira Kania — Personal portfolio.">
+    <title>AK | Azira Kania</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,600;1,400&family=DM+Sans:wght@300;400;500&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+</head>
+<body>
+
+    <div class="cursor-dot" id="cursor-dot"></div>
+    <div class="cursor-ring" id="cursor-ring"></div>
+
+    <!-- NAVBAR -->
+    <header>
+        <nav>
+            <div class="logo">ak<span>.</span></div>
+
+            <button class="hamburger" id="hamburger" aria-label="Open menu">
+                <span></span><span></span><span></span>
+            </button>
+
+            <ul class="nav-links" id="nav-links">
+                <li><a href="#about">About</a></li>
+                <li><a href="#skills">Skills</a></li>
+                <li><a href="#hobi">Hobbies</a></li>
+                <li><a href="#projects">Projects</a></li>
+                <li><a href="#education">Education</a></li>
+                <li><a href="#gallery">Gallery</a></li>
+                <li><a href="#contact">Contact</a></li>
+            </ul>
+
+            <button id="theme-toggle" aria-label="Toggle theme">☀️</button>
+        </nav>
+    </header>
+
+    <!-- HERO -->
+    <section id="hero">
+        <div class="hero-container">
+            <div class="hero-text reveal-up">
+                <span class="intro">✦ hey, i'm</span>
+                <h1>Azira Kania</h1>
+                <h3>Informatics Student <span class="divider">|</span> Learning Web Development</h3>
+                <p class="desc">
+                    An informatics student figuring out the world of web development one line at a time. Into clean, simple, and actually usable stuff.
+                </p>
+                <div class="hero-buttons">
+                    <a href="#about" class="btn">About Me</a>
+                    <a href="#contact" class="btn-outline">Get In Touch</a>
+                </div>
+            </div>
+
+            <div class="hero-image reveal-up delay-2">
+                <div class="img-glow"></div>
+                <img src="foto1.jpeg" alt="Azira Kania">
+            </div>
+        </div>
+
+        <div class="hero-scroll-hint">
+            <span>scroll</span>
+            <div class="scroll-line"></div>
+        </div>
+    </section>
+
+    <!-- ABOUT -->
+    <section id="about" class="container about-flex">
+        <div class="about-img reveal-left">
+            <img src="foto2.jpeg" alt="Azira Kania">
+            <div class="about-img-deco"></div>
+        </div>
+
+        <div class="about-content reveal-right">
+            <span class="section-tag">✦ about me</span>
+            <h3>Hey! Nice to Meet You</h3>
+            <p>I'm Azira Kania, an informatics student slowly finding my place in the tech world. I like building things that don't just work, but actually feel good to use.</p>
+            <p>Learning isn't just about theory for me, it's about trying stuff, breaking it, and figuring out why. When I'm not doing uni stuff, I'm messing around with design, listening to music, or working on random side projects.</p>
+
+            <div class="biodata-list">
+                <div class="biodata-item"><span class="biodata-label">Name</span><span class="biodata-value">Azira Kania</span></div>
+                <div class="biodata-item"><span class="biodata-label">Born</span><span class="biodata-value">Earth, June 13, 2005</span></div>
+                <div class="biodata-item"><span class="biodata-label">Based In</span><span class="biodata-value">Aceh, Indonesia</span></div>
+                <div class="biodata-item"><span class="biodata-label">Education</span><span class="biodata-value">Informatics Student</span></div>
+                <div class="biodata-item"><span class="biodata-label">Email</span><span class="biodata-value">azira@gmail.com</span></div>
+            </div>
+        </div>
+    </section>
+
+    <!-- SKILLS -->
+    <section id="skills">
+        <div class="container">
+            <span class="section-tag centered">✦ what i know</span>
+            <h2 class="section-title">My Skills</h2>
+
+            <div class="skills-carousel-outer">
+                <button class="skills-arrow skills-arrow-left" id="skillsPrev" aria-label="Previous">
+                    <i class="fa fa-chevron-left"></i>
+                </button>
+
+                <div class="skills-carousel-viewport" id="skillsViewport">
+                    <div class="skills-carousel-track" id="skillsTrack">
+
+                        <div class="skill-card">
+                            <div class="skill-card-icon"><i class="fa-brands fa-html5"></i></div>
+                            <h4 class="skill-card-name">HTML</h4>
+                            <span class="skill-card-chip">Markup</span>
+                            <p class="skill-card-desc">Building semantic and accessible web page structures.</p>
+                        </div>
+
+                        <div class="skill-card">
+                            <div class="skill-card-icon"><i class="fa-brands fa-css3-alt"></i></div>
+                            <h4 class="skill-card-name">CSS</h4>
+                            <span class="skill-card-chip">Styling</span>
+                            <p class="skill-card-desc">Crafting responsive and visually modern website layouts.</p>
+                        </div>
+
+                        <div class="skill-card">
+                            <div class="skill-card-icon"><i class="fa-brands fa-js"></i></div>
+                            <h4 class="skill-card-name">JavaScript</h4>
+                            <span class="skill-card-chip">Programming</span>
+                            <p class="skill-card-desc">Making websites interactive, dynamic, and user-friendly.</p>
+                        </div>
+
+                        <div class="skill-card">
+                            <div class="skill-card-icon"><i class="fa-brands fa-php"></i></div>
+                            <h4 class="skill-card-name">PHP</h4>
+                            <span class="skill-card-chip">Backend</span>
+                            <p class="skill-card-desc">Developing server-side logic and database-driven web apps.</p>
+                        </div>
+
+                        <div class="skill-card">
+                            <div class="skill-card-icon"><i class="fa-brands fa-python"></i></div>
+                            <h4 class="skill-card-name">Python</h4>
+                            <span class="skill-card-chip">Programming</span>
+                            <p class="skill-card-desc">Writing clean scripts for automation, data, and logic tasks.</p>
+                        </div>
+
+                        <div class="skill-card">
+                            <div class="skill-card-icon"><i class="fa fa-code"></i></div>
+                            <h4 class="skill-card-name">C</h4>
+                            <span class="skill-card-chip">Programming</span>
+                            <p class="skill-card-desc">Understanding low-level programming and memory management.</p>
+                        </div>
+
+                        <div class="skill-card">
+                            <div class="skill-card-icon"><i class="fa fa-pen-nib"></i></div>
+                            <h4 class="skill-card-name">UI/UX Design</h4>
+                            <span class="skill-card-chip">Design</span>
+                            <p class="skill-card-desc">Designing intuitive and visually appealing user interfaces.</p>
+                        </div>
+
+                    </div>
+                </div>
+
+                <button class="skills-arrow skills-arrow-right" id="skillsNext" aria-label="Next">
+                    <i class="fa fa-chevron-right"></i>
+                </button>
+            </div>
+
+            <div class="skills-dots" id="skillsDots"></div>
+        </div>
+    </section>
+
+    <!-- HOBI -->
+    <section id="hobi">
+        <div class="container">
+            <span class="section-tag centered">✦ things i love</span>
+            <h2 class="section-title">My Hobbies</h2>
+            <div class="hobi-grid">
+                <div class="hobi-card reveal-up">
+                    <div class="hobi-icon"><i class="fa fa-book"></i></div>
+                    <p class="hobi-title">Reading Novels</p>
+                    <p class="hobi-desc">There's something about getting completely lost in a story — different worlds, different lives, all from a few hundred pages.</p>
+                </div>
+                <div class="hobi-card reveal-up delay-1">
+                    <div class="hobi-icon"><i class="fa fa-music"></i></div>
+                    <p class="hobi-title">Listening to Music</p>
+                    <p class="hobi-desc">Music is always on — helps me focus, calms me down, or just makes whatever I'm doing feel better.</p>
+                </div>
+                <div class="hobi-card reveal-up delay-2">
+                    <div class="hobi-icon"><i class="fa fa-tv"></i></div>
+                    <p class="hobi-title">Watching Shows</p>
+                    <p class="hobi-desc">Films and series for pure enjoyment — and honestly, a surprising amount of creative inspo too.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- PROJECTS -->
+    <section id="projects">
+        <div class="container">
+            <span class="section-tag centered">✦ what i've built</span>
+            <h2 class="section-title">My Projects</h2>
+
+            <div class="projects-slider-outer">
+                <button class="proj-arrow proj-arrow-left" id="projPrev" aria-label="Previous">
+                    <i class="fa fa-arrow-left"></i>
+                </button>
+
+                <div class="projects-slider-stage" id="projStage">
+
+                    <div class="proj-slide" data-index="0">
+                        <div class="proj-slide-preview">
+                            <img src="proj1.png" alt="DigitalaStore" class="proj-slide-img" onerror="this.style.display='none';this.nextElementSibling.style.display='flex'">
+                            <div class="proj-slide-icon-fallback">
+                                <i class="fa fa-globe"></i>
+                            </div>
+                            <div class="proj-slide-overlay">
+                                <span class="proj-slide-label">DigitalaStore</span>
+                            </div>
+                        </div>
+                        <div class="proj-slide-body">
+                            <h4>DigitalaStore</h4>
+                            <p>A Java-based electronics store management app — featuring product management, transaction tracking, user management, and seamless digital payment options.</p>
+                            <div class="proj-slide-tags">
+                                <span>#Java</span><span>#Spring Boot</span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="proj-slide" data-index="1">
+                        <div class="proj-slide-preview">
+                            <img src="proj2.png" alt="NatureCheck" class="proj-slide-img" onerror="this.style.display='none';this.nextElementSibling.style.display='flex'">
+                            <div class="proj-slide-icon-fallback">
+                                <i class="fa fa-shield-halved"></i>
+                            </div>
+                            <div class="proj-slide-overlay">
+                                <span class="proj-slide-label">NatureCheck</span>
+                            </div>
+                        </div>
+                        <div class="proj-slide-body">
+                            <h4>NatureCheck</h4>
+                            <p>A smart platform for checking real-time safety conditions of natural destinations, helping travelers avoid risks like extreme weather, closed routes, and hazardous activity.</p>
+                            <div class="proj-slide-tags">
+                                <span>#Figma</span><span>#UI/UX</span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="proj-slide" data-index="2">
+                        <div class="proj-slide-preview">
+                            <img src="proj3.png" alt="University Save Tree" class="proj-slide-img" onerror="this.style.display='none';this.nextElementSibling.style.display='flex'">
+                            <div class="proj-slide-icon-fallback">
+                                <i class="fa fa-tree"></i>
+                            </div>
+                            <div class="proj-slide-overlay">
+                                <span class="proj-slide-label">University Save Tree</span>
+                            </div>
+                        </div>
+                        <div class="proj-slide-body">
+                            <h4>University Save Tree</h4>
+                            <p>An interactive platform for monitoring campus tree health, educating students on environmental impact, and tracking CO₂ absorption through student participation.</p>
+                            <div class="proj-slide-tags">
+                                <span>#Upcoming Mobile App</span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="proj-slide proj-slide--demo" data-index="3">
+                        <div class="proj-slide-tabs">
+                            <button class="proj-tab active" data-tab="demo">Live Demo</button>
+                            <button class="proj-tab" data-tab="info">About</button>
+                        </div>
+
+                        <div class="proj-tab-content proj-tab-content--demo active" data-content="demo">
+                            <div class="calc-frame-wrapper">
+                                <iframe
+                                    src="https://synthcalc.netlify.app/"
+                                    class="calc-frame"
+                                    frameborder="0"
+                                    loading="lazy"
+                                    title="Calculator Demo">
+                                </iframe>
+                            </div>
+                        </div>
+
+                        <div class="proj-tab-content proj-tab-content--info" data-content="info">
+                            <div class="proj-slide-preview">
+                                <img src="proj4.png" alt="Calculator" class="proj-slide-img" onerror="this.style.display='none';this.nextElementSibling.style.display='flex'">
+                                <div class="proj-slide-icon-fallback">
+                                    <i class="fa fa-calculator"></i>
+                                </div>
+                                <div class="proj-slide-overlay">
+                                    <span class="proj-slide-label">Calculator</span>
+                                </div>
+                            </div>
+                            <div class="proj-slide-body">
+                                <h4>Calculator</h4>
+                                <p>A clean calculator app built with HTML, CSS, and JavaScript — featuring a minimal interface and smooth user experience.</p>
+                                <div class="proj-slide-tags">
+                                    <span>#JavaScript</span><span>#HTML</span><span>#CSS</span>
+                                </div>
+                                <div class="proj-slide-links">
+                                    <a href="https://synthcalc.netlify.app/" target="_blank" class="proj-btn-demo">Open Full Demo</a>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                </div>
+
+                <button class="proj-arrow proj-arrow-right" id="projNext" aria-label="Next">
+                    <i class="fa fa-arrow-right"></i>
+                </button>
+            </div>
+
+            <div class="proj-dots" id="projDots"></div>
+        </div>
+    </section>
+
+    <!-- EDUCATION -->
+    <section id="education">
+        <div class="container">
+            <span class="section-tag centered">✦ journey</span>
+            <h2 class="section-title">Education</h2>
+            
+            <div class="education-grid">
+                <div class="timeline-item reveal-up">
+                    <div class="timeline-icon"><i class="fa fa-school"></i></div>
+                    <div class="timeline-body">
+                        <h4>MIN 17 Bireuen</h4>
+                        <span>2012 – 2018</span>
+                        <p>Completed primary education while building fundamental knowledge and early learning habits.</p>
+                    </div>
+                </div>
+
+                <div class="timeline-item reveal-up delay-1">
+                    <div class="timeline-icon"><i class="fa fa-school"></i></div>
+                    <div class="timeline-body">
+                        <h4>MTSN 4 Bireuen</h4>
+                        <span>2018 – 2021</span>
+                        <p>Strengthened academic skills and began exploring personal interests and potential.</p>
+                    </div>
+                </div>
+
+                <div class="timeline-item reveal-up">
+                    <div class="timeline-icon"><i class="fa fa-school"></i></div>
+                    <div class="timeline-body">
+                        <h4>MAN 2 Bireuen</h4>
+                        <span>2021 – 2024</span>
+                        <p>Finished high school while building up my curiosity for learning and laying down a solid foundation to grow from.</p>
+                    </div>
+                </div>
+
+                <div class="timeline-item reveal-up delay-1">
+                    <div class="timeline-icon"><i class="fa fa-graduation-cap"></i></div>
+                    <div class="timeline-body">
+                        <h4>Universitas Syiah Kuala</h4>
+                        <span>2024 – Present</span>
+                        <p>Studying informatics and picking up the fundamentals of programming and tech along the way.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- GALLERY -->
+    <section id="gallery" class="container">
+        <span class="section-tag centered">✦ gallery</span>
+        <h2 class="section-title">Gallery & Music</h2>
+
+        <h3 class="sub-title">My Gallery</h3>
+        <div class="gallery-grid">
+            <div class="gallery-item reveal-up"     onclick="openLightbox(0)"><img src="foto3.jpeg" alt="Photo 1"></div>
+            <div class="gallery-item reveal-up delay-1" onclick="openLightbox(1)"><img src="foto4.jpeg" alt="Photo 2"></div>
+            <div class="gallery-item reveal-up delay-2" onclick="openLightbox(2)"><img src="foto5.jpeg" alt="Photo 3"></div>
+            <div class="gallery-item reveal-up"     onclick="openLightbox(3)"><img src="foto6.jpeg" alt="Photo 4"></div>
+            <div class="gallery-item reveal-up delay-1" onclick="openLightbox(4)"><img src="foto7.jpeg" alt="Photo 5"></div>
+            <div class="gallery-item reveal-up delay-2" onclick="openLightbox(5)"><img src="foto8.jpeg" alt="Photo 6"></div>
+        </div>
+
+        <!-- LIGHTBOX -->
+        <div class="lightbox-overlay" id="lightboxOverlay" onclick="closeLightboxOnBg(event)">
+            <div class="lightbox-inner">
+                <button class="lightbox-close" onclick="closeLightbox()">✕</button>
+                <button class="lightbox-nav lightbox-prev" onclick="lightboxNav(-1)">‹</button>
+                <img id="lightboxImg" src="" alt="Gallery photo">
+                <button class="lightbox-nav lightbox-next" onclick="lightboxNav(1)">›</button>
+            </div>
+        </div>
+
+        <h3 class="sub-title" style="margin-top: 3rem;">My Music</h3>
+        <div class="music-list">
+            <div class="music-card" data-audio="lagu1">
+                <div class="icon-play"><i class="fa-solid fa-play"></i></div>
+                <div class="music-info"><h4>Gabriela</h4><p>Katseye</p></div>
+                <span class="music-time">0:00 / 0:00</span>
+            </div>
+            <div class="music-card" data-audio="lagu2">
+                <div class="icon-play"><i class="fa-solid fa-play"></i></div>
+                <div class="music-info"><h4>Bittersweet</h4><p>Mingyu & Wonwoo</p></div>
+                <span class="music-time">0:00 / 0:00</span>
+            </div>
+            <div class="music-card" data-audio="lagu3">
+                <div class="icon-play"><i class="fa-solid fa-play"></i></div>
+                <div class="music-info"><h4>Let The World Burn</h4><p>Chris Grey</p></div>
+                <span class="music-time">0:00 / 0:00</span>
+            </div>
+            <div class="music-card" data-audio="lagu4">
+                <div class="icon-play"><i class="fa-solid fa-play"></i></div>
+                <div class="music-info"><h4>Lilith</h4><p>Saint Avangeline</p></div>
+                <span class="music-time">0:00 / 0:00</span>
+            </div>
+            <div class="music-card" data-audio="lagu5">
+                <div class="icon-play"><i class="fa-solid fa-play"></i></div>
+                <div class="music-info"><h4>Moth To A Flame</h4><p>The Weeknd</p></div>
+                <span class="music-time">0:00 / 0:00</span>
+            </div>
+            <div class="music-card" data-audio="lagu6">
+                <div class="icon-play"><i class="fa-solid fa-play"></i></div>
+                <div class="music-info"><h4>Killin It Girl</h4><p>J-hope ft.GloRilla</p></div>
+                <span class="music-time">0:00 / 0:00</span>
+            </div>
+            <div class="music-card" data-audio="lagu7">
+                <div class="icon-play"><i class="fa-solid fa-play"></i></div>
+                <div class="music-info"><h4>ExtraL</h4><p>Jennie & Doechii</p></div>
+                <span class="music-time">0:00 / 0:00</span>
+            </div>
+        </div>
+
+        <audio id="lagu1" src="Lagu1.mp3"></audio>
+        <audio id="lagu2" src="Lagu2.mp3"></audio>
+        <audio id="lagu3" src="Lagu3.mp3"></audio>
+        <audio id="lagu4" src="Lagu4.mp3"></audio>
+        <audio id="lagu5" src="Lagu5.mp3"></audio>
+        <audio id="lagu6" src="Lagu6.mp3"></audio>
+        <audio id="lagu7" src="Lagu7.mp3"></audio>
+    </section>
+
+    <!-- COMMENTS -->
+    <section id="comments" class="container">
+        <div class="ps-header reveal-up">
+            <div class="ps-icon-wrap"><i class="fa-regular fa-comment-dots"></i></div>
+            <span class="section-tag centered"> Message & suggestion</span>
+            <h2 class="section-title">Message &amp; Suggestion</h2>
+            <p class="ps-subtitle">Got a message or suggestion for me? Fill in the form below,<br>I'd love to read every single one! ✦</p>
+        </div>
+
+        <div class="ps-card reveal-up delay-1">
+            <div class="ps-field">
+                <label for="psName"><i class="fa-solid fa-user"></i> Name</label>
+                <input type="text" id="psName" placeholder="Your Name..." maxlength="100" autocomplete="off">
+            </div>
+            <div class="ps-field">
+                <label for="psEmail"><i class="fa-solid fa-at"></i> Email</label>
+                <input type="email" id="psEmail" placeholder="email@example.com" maxlength="150" autocomplete="off">
+            </div>
+            <div class="ps-field">
+                <label for="psMessage"><i class="fa-solid fa-heart"></i> Message / Suggestion</label>
+                <textarea id="psMessage" rows="5" placeholder="Write your message here..." maxlength="1000"></textarea>
+                <span class="ps-char-count"><span id="psCharLeft">1000</span> chars left</span>
+            </div>
+            <button class="ps-send-btn" id="psSendBtn" onclick="submitPesan()">Send your message ✦</button>
+            <p id="ps-feedback" class="ps-feedback"></p>
+        </div>
+
+        <div class="ps-comments-section reveal-up delay-2">
+            <div class="ps-comments-header">
+                <i class="fa-regular fa-comment-dots"></i>
+                <h3>New comments</h3>
+            </div>
+            <div class="ps-list" id="psList">
+                <div class="ps-loading" id="psLoading">
+                    <span class="ps-dot"></span><span class="ps-dot"></span><span class="ps-dot"></span>
+                </div>
+            </div>
+            <div class="ps-pagination" id="psPagination"></div>
+        </div>
+    </section>
+
+    <!-- CONTACT -->
+    <section id="contact" class="container">
+        <span class="section-tag centered">✦ contact</span>
+        <h2 class="section-title">Get In Touch</h2>
+
+        <div class="contact-wrapper">
+            <div class="contact-card reveal-up">
+                <div class="contact-icon-wrap">
+                    <i class="fa-brands fa-at"></i>
+                </div>
+                <h3>Let's Connect</h3>
+                <p>Interested in my work or want to collaborate? Find me on socials or drop me a message through the form above.</p>
+                <div class="social-links">
+                    <a href="https://github.com/" target="_blank" class="social-link" aria-label="GitHub">
+                        <span class="social-link-icon"><i class="fa-brands fa-github"></i></span>
+                        <span class="social-link-label">GitHub</span>
+                        <i class="fa fa-arrow-up-right-from-square social-link-arrow"></i>
+                    </a>
+                    <a href="https://t.me/actlikeanangeldresslikecrvzy" target="_blank" class="social-link" aria-label="Telegram">
+                        <span class="social-link-icon"><i class="fa-brands fa-telegram"></i></span>
+                        <span class="social-link-label">Telegram</span>
+                        <i class="fa fa-arrow-up-right-from-square social-link-arrow"></i>
+                    </a>
+                    <a href="https://instagram.com/nichaholic" target="_blank" class="social-link" aria-label="Instagram">
+                        <span class="social-link-icon"><i class="fa-brands fa-instagram"></i></span>
+                        <span class="social-link-label">Instagram</span>
+                        <i class="fa fa-arrow-up-right-from-square social-link-arrow"></i>
+                    </a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <footer>
+        <p>© 2026 <span>Azira Kania</span></p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
